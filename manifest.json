@@ -1,13 +1,13 @@
 {
   "name": "LINEA Voice-01",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "path": "linea-voice-01-0.3.0.ota.bin",
-        "md5": "06207a8c0208a4e6b8b7475697528642",
-        "summary": "LINEA Voice-01: aktualizacje przez Home Assistant, konfiguracja Wi-Fi i korekcja mowy."
+        "path": "linea-voice-01-0.3.1.ota.bin",
+        "md5": "a886635b66f99b1607cfa5cd01b862b6",
+        "summary": "Test wyciszenia zegarow MAX98357A podczas nasluchu. Regulacja AGC mikrofonu, pomiar sygnalu Wi-Fi i okresowy roaming przy slabym sygnale."
       }
     }
   ]
